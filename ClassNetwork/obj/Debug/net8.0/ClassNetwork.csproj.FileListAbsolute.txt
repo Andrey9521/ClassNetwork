@@ -1,0 +1,14 @@
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\bin\Debug\net8.0\ClassNetwork.exe
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\bin\Debug\net8.0\ClassNetwork.deps.json
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\bin\Debug\net8.0\ClassNetwork.runtimeconfig.json
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\bin\Debug\net8.0\ClassNetwork.dll
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\bin\Debug\net8.0\ClassNetwork.pdb
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\obj\Debug\net8.0\ClassNetwork.GeneratedMSBuildEditorConfig.editorconfig
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\obj\Debug\net8.0\ClassNetwork.AssemblyInfoInputs.cache
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\obj\Debug\net8.0\ClassNetwork.AssemblyInfo.cs
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\obj\Debug\net8.0\ClassNetwork.csproj.CoreCompileInputs.cache
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\obj\Debug\net8.0\ClassNetwork.dll
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\obj\Debug\net8.0\refint\ClassNetwork.dll
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\obj\Debug\net8.0\ClassNetwork.pdb
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\obj\Debug\net8.0\ClassNetwork.genruntimeconfig.cache
+D:\Save program IT\C#\ClassNetwork\ClassNetwork\obj\Debug\net8.0\ref\ClassNetwork.dll
